@@ -1,0 +1,15 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+    int n, m;
+    cin >> n >> m;
+    int i = 0;
+    while(n*m!=0) {
+        n--; m--; i++;
+    }
+    if(i%2==0) cout << "Malvika";
+    else cout << "Akshat";
+    return 0;
+}
