@@ -25,7 +25,7 @@ int main()
             ll sum = 0;
             for (int i = 1; i <= n; i++)
             {
-                ans.push_back(i);
+                ans.pb(i);
                 sum += i;
             }
             bool check = false;
