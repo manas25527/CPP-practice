@@ -25,7 +25,11 @@ int main()
     while(t--)
     {
         long long a; cin >> a;
-        int root = (int)(sqrt(a));
+        if(a==1) {
+            cout << "NO\n";
+            continue;
+        }
+        ll root = (ll)(sqrt(a));
         if(root*root==a && prime[root]) cout << "YES\n";
         else cout << "NO\n";
     }
